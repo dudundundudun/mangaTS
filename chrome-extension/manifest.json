@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "AI Manga & Image Translator",
+  "description": "Translate text on images (manga, webtoons, comics) right in your browser.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "src/popup/popup.html"
+  },
+  "options_page": "src/options/options.html",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/background/index.ts"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/content/index.tsx"]
+    }
+  ]
+}

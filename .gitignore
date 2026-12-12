@@ -1,0 +1,22 @@
+# Python virtual environment & cache
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node dependencies & build output
+node_modules/
+dist/
+chrome-extension/node_modules/
+chrome-extension/dist/
+
+# Logs, secrets & local test scripts (may contain API keys)
+*.log
+.env
+.env.*
+backend/test_*.py
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
